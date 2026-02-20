@@ -1,0 +1,23 @@
+# IBM watsonx.data Milvus Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies (with compatibility fixes)
+setuptools>=65.0.0,<70.0.0  # pymilvus requires pkg_resources which was removed in setuptools 70+
+marshmallow<4.0.0  # environs (pymilvus dependency) requires marshmallow 3.x
+
+# Core Milvus client library
+pymilvus==2.3.3
+
+# IBM Watson AI SDK for embeddings
+ibm-watsonx-ai>=0.2.0
+
+# For loading environment variables
+python-dotenv>=1.0.0
+
+# For better performance
+grpcio>=1.49.1
+grpcio-tools>=1.49.1
+
+# For data manipulation
+numpy>=1.21.0
+pandas>=1.3.0
